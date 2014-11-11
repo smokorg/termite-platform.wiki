@@ -1,1 +1,1 @@
-&copy; **SmokOrg**
+&copy; 2014 **SmokOrg**
