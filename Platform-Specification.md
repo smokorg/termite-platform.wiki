@@ -14,7 +14,7 @@ Once the plugin has been loaded, it can be in one of the following states:
 
 Refer to the following state diagram for an overview of the full lifecycle of a **Plugin**:
 
-[Plugin State Diagram]
+![](https://raw.githubusercontent.com/smokorg/nano-platform/master/docs/specs/diagrams/plugin-state-dg.png)
 
 ### Initial state
 
