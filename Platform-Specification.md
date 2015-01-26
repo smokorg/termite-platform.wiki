@@ -35,10 +35,37 @@ Resource Loader object protocol:
 
 class ResourceLoader:
 
-    def load(self, str_id, *args, **kwargs):
+    def load(self, str_rc_id_specs, *args, **kwargs):
        # perform the lookup and load here
 
 ```
+
+### Resource ID String Specification
+
+The resource ID string specification is as follows:
+
+```
+[[<protocol>:]...]<resource_id>
+```
+
+where:
+
+* **```protocol```** - protocol which determines the means of accessing the resource (e.g. ```file```, ```plugin```, ```class``` etc)
+* **```resource_id```** - the actual resource ID. In the context of the access mechanism (protocol handler), this may be: the file path, the name of the plugin, the full class name, etc
+
+### Examples of Resource ID Strings
+
+* ```plugin:core-event-loop```
+* ```file:conf/platform.ini```
+* ```class:nanopp.platform.Platform```
+* ```singleton-object```
+* ```bca87585-18bd-440f-87a9-7cc44e56a639```
+
+or, some complex ones:
+
+* ```plugin:tar.gz:my-plugin-2.3```
+* ```plugin:zip:ui-plugin.zip```
+* ```file:zip:archive.zip/someFile.txt```
 
 ## Protocols and protocol handlers
 ### Protocol Hanlders
