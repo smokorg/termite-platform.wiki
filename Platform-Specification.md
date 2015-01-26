@@ -29,6 +29,22 @@ Once a `PluginResource` is created, and thus the initial structure of the plugin
 
 # Resources
 
+Resource Loader object protocol:
+
+```python
+
+class ResourceLoader:
+
+    def load(self, str_id, *args, **kwargs):
+       # perform the lookup and load here
+
+```
+
+## Protocols and protocol handlers
+### Protocol Hanlders
+### Supported protocols
+
+
 # Storage
 
 # Service Locator
